@@ -1,320 +1,198 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html xmlns="https://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
-<head>
-	<meta https-equiv="content-type" content="text/html; charset=utf-8" />
-	<meta name="description" content="Dr. Ali Hadi personel website" />
-	<meta name="keywords" content="DFIR,Digital Forensics,Memory Forensics,Malware,Malware Analysis,Network Security,Computer Security,Information Security,Python,Penetration Testing,Operating Systems" />
-	<meta name="author" content="B!n@ry" />
-	<link rel="stylesheet" type="text/css" href="files/ashemery.css" title="Basic Noise" media="all" />
-	<title>Ali Hadi | DFIR and Adversary Simulation Researcher</title>
-</head>
+<!DOCTYPE html>
 
-<body>
-<div id="container980">
-	<div id="header">
-		<h1><a href="index.html">Ali Hadi</a></h1>
-		<h2><i>"Education never ends, Watson. It is a series of lessons, with the greatest for the last.</i>" - Sherlock Holmes</h2>
-	</div>
-	<div id="menu"> 
-		<ul>     
-			<li><a href="index.html">Home</a></li>
-			<li><a href="courses.html">Courses</a></li>
-			<li><a href="research.html">Research</a></li>
-			<li><a href="publications.html">Publications</a></li>			
-			<li><a class="current" href="dfir.html">Datasets</a></li>			
-			<li><a href="bio.html">Bio</a></li>
-			<li><a href="misc.html">Misc</a></li>
-			<li><a href="contact.html">Contact</a></li>
-		</ul>
-	</div>
-	
-	<div id="feature">
-
-	</div>
-
-	<div id="main">
-		<div id="content">
-
-<hr/>
-This page is still to be updated...
-<hr/><br>
-			
-<h3>Digital Forensic Challenge Images (Datasets)</h3>
-<p>This page contains all the digital forensic challenges (datasets) I prepare either for a training course I teach, a DFIR challenge done @Security4Arabs, 
-	testing an application or written code, or just for fun! The current challenges are: <a href="#Challenge1">Challenge #1</a>, 
-	<a href="#Challenge2">Challenge #2</a>, <a href="#Challenge3">Challenge #3</a>, <a href="#Challenge4">Challenge #4</a>, 
-	<a href="#Challenge5">Challenge #5</a>, <a href="#Challenge6">Challenge #6</a>, <a href="#Challenge7">Challenge #7</a>, <a href="#Challenge8">Challenge #8</a>, 
-	<a href="#Challenge9">Challenge #9</a>, <a href="#Challenge10">Challenge #10</a>, <a href="#Challenge11">Challenge #11</a>, 
-	<a href="#Memory01">Memory Forensics #01</a>, <a href="#Unallocated01">UNALLOCATED Disk Space #01</a>, and different <a href="#LinuxForensics">Linux Forensic</a> Cases. 
-	More will be added soon, so keep checking the site for updates.</p>
-
-<p><b>Note:</b> If you have any questions, comments, or feedback, feel free to reach out, and I'll do my best to respond when time permits. 
-	You're welcome to use my publicly shared work for training, research, presentations, or educational purposes, completely free of charge. 
-	I only ask that you give appropriate credit and, if possible, let me know so I can keep track of how my work is being used. 
-	Regarding dataset reports, solutions, and writeups, I'm currently unable to provide these materials due to other commitments. 
-	Please refer to publicly available community writeups and kindly avoid requesting these materials until further notice. 
-	Thank you for your understanding and support!</p><hr/>
-
-<ul>
-<li><h3><a name="Challenge1">Challenge #1</a> - Web Server Case</li></h3>
-<p>A company’s web server has been breached through their website. 
-Our team arrived just in time to take a forensic image of the running system and its memory for further analysis.
-All of the case files can be found <a href="https://archive.org/details/dfir-case1" target="_blank">here</a>. Old upload could be found below 
-	(I'm using them as an alternative now):
-<ol>
-	<li>System Image: <a href="https://mega.co.nz/#!0FY2jC6C!IrWGIEicYrlodQnfttXLhbCFD551plWigzd097ue25s" target="_blank">here</a></li>
-	<li>System Memory: <a href="https://mega.co.nz/#!1UpjkTab!RP_QeooLaxA7bixLxkHLIqhWKfQ9G_0M58NSUchRn68" target="_blank">here</a></li>
-	<li>Hashes: <a href="https://mega.co.nz/#!FFZHBZxI!7vGrnQzN4ZK_XwcKBu8mQKzIKcdE7tM3rQ_zTqJQ6-U" target="_blank">here</a></li>
-	<li>Passwords = <a href="https://mega.nz/file/ZRBlyITI#HcnwqU3DgSHbsSoSlUGxgMwzFexLSk5sZn6oXMd4PVA" target="_blank">here</a></li>
-	<li>Other download URLs from (Archive.org) could be found here: <a href="https://archive.org/details/dfir-case1" target="_blank">here</a></li>
-</ol>
-
-To successfully solve this challenge, a report with answers to the tasks below is required:
-<ol>
-	<li>What type of attacks has been performed on the box?</li>
-	<li>How many users has the attacker(s) added to the box, and how were they added?</li>
-	<li>What leftovers (files, tools, info, etc) did the attacker(s) leave behind? (assume our team arrived in time and the attacker(s) couldn’t clean and cover their tracks)</li>
-	<li>What software has been installed on the box, and were they installed by the attacker(s) or not?</li>
-	<li>Using memory forensics, can you identify the type of shellcode used?</li>
-	<li>What is the timeline analysis for all events that happened on the box?</li>
-	<li>What is your hypothesis for the case, and what is your approach in solving it?</li>
-	<li>Is there anything else you would like to add?</li>
-</ol>
-
-<b>Bonus Question:</b> what are the directories and files, that have been added by the attacker(s)? List all with proof.<br>
-<b>Important Note:</b> do not use commercial tools for your own learning benefit.<br><br>
-</p>
-<p>End of Case.</p><hr>
-
-<li><h3><a name="Challenge2">Challenge #2</a> - User Policy Violation Case</li></h3>
-<p>This is another digital forensics image that was prepared to cover a full Windows Forensics course.<br>
-<ol>
-	<li>System Image: <a href="https://mega.nz/file/1NR3BSSY#xXrNXsjdHYqxnbRacG7GwIaSpVk_HEHimDRucThw6OM" target="_blank">here</a></li>
-	<li>Hashes & Password: <a href="https://mega.nz/file/IRADXKra#sztLoSdfE2OvqbssvGoyBP3fQ1GB_hZQA7zybxjCvng" target="_blank">here</a></li>
-	<li>Other download URLs from (Archive.org) could be found here: <a href="https://archive.org/details/4orensics.case2.7z" target="_blank">here</a></li>
-</ol>
-
-You can use the image to learn the following:
-<ol>
-	<li>File Carving, Custom Carving, and Keyword Searching</li>
-	<li>File System Forensics - NTFS</li>
-	<li>Deep Windows Registry Forensics: System and User Hives</li>
-	<ul> 
-		<li>SYSTEM</li>
-		<li>SOFTWARE</li>
-		<li>SAM</li>
-		<li>NTUSER.DAT</li>
-		<li>USRCLASS.DAT</li>
-	</ul>
-	<li>Other Windows Files: LNK, Jump Lists, Libraries, etc</li>
-	<li>Application Compatibility Cache (ShimCache)</li>
-	<li>Analyzing Windows Search (Search Charm)</li>
-	<li>Analyzing Thumb Caches</li>		
-	<li>Analyzing Prefetch Files</li>
-	<li>Analyzing Recycle Bin(s)</li>		
-	<li>USB Forensics</li>
-	<li>Events Analysis</li>	
-	<li>Email Forensics: Web and Outlook</li>
-	<li>Browser Forensics: Internet Explorer and Google Chrome</li>
-	<li>Skype Forensics</li>
-</ol>
-
-<p>This image covers most if not all of the recent system artifacts that you might encounter.
-Let me know if you need any help or if you are an instructor and want the answers to each part of the case.
-I will only send the answers to verified instructors.</p>
-
-<p>End of Case.</p><hr>
-
-
-<li><h3><a name="Challenge3">Challenge #3</a> - Mystery Hacked System</li></h3>
-<p>This is another digital forensics image that was prepared to for a Windows and File System Forensics course. This is a little of a mystery, 
-	so I won't be giving out too much clues about what you can learn in this case, but I assure you, you can learn a lot ;)<br>
-<ol>
-	<li>System Image: <a href="https://mega.nz/file/VEAXzYST#XQVZokcatOOciD6uU_cCVCmgUt7px3y6ljgB93kq4fk" target="_blank">here</a></li>
-	<li>Hashes: <a href="https://mega.nz/file/8BBDWBTR#H-g5OvBwtYIrzh0ldhwaGIaEXtUc98JwSnNI6GfP0Ic" target="_blank">here</a></li>
-	<li>Password = <a href="https://mega.nz/file/cIpCgbxB#-hQeqYs3PP8FyldO20NxIUTokPV7TVGFIQKvLc7yAeQ" target="_blank">here</a></li>
-	<li>Other download URLs from (Archive.org) could be found here: <a href="https://archive.org/details/windows8.1challenge3.001.7z" target="_blank">here</a></li>
-</ol>
-
-<p> One day an IT dept. guy/gal came to work to find the message below written in a file on his/her system!
-He/Her immediately reported that to you. Now you must:
-<img border="0" src="images/catchme.png" class="center" />
-<li>How was this system hacked? (What is your hypothesis)</li>
-<li>What evidence did you find that proves your hypothesis?</li> 
-<li>How did you approach and solve the case? (write a report)</li>
-<li>Anything you would like to add?</li></p>
-
-<p>End of Case.</p><hr>
-
-<li><h3><a name="Challenge4">Challenge #4</a> - Launching Attacks from Alternate Data Streams</li></h3>
-This is another digital forensics image that was prepared for to test the following:
-<ol>
-	<li>Hidding EXEs in ADS</li>
-	<li>Running Malicious EXEs from ADS</li>
-	<li>Checking if Windows Defender (or other AVs), truly scan ADS</li>
-	<li>Hiding Malicious EXEs in Stealthy ADS</li>
-	<li>Showing How all of the above methods could be detected</li>
-</ol>
-
-File are below:
-<ol>
-	<li>Forensic Image: <a href="https://mega.nz/file/cVxUTJQa#VuAVSoAFi5-LagovNTz7F22HeThO_viP91WA-ysv6S0" target="_blank">here</a></li>
-	<li>Hashes: <a href="https://mega.nz/file/1JZH3QSI#yJnKOJ9_84egC19zHziA-yrbXYbWSFmKv5dx6KyJlJI" target="_blank">here</a></li>
-	<li>File List: <a href="https://mega.nz/file/ZQARHYhZ#1FoI2pzY1r6Ioh8Uu17U1eSntZ73UE2nkIMX-3cogyM" target="_blank">here</a></li>
-	<li>Other download URLs from (Archive.org) could be found here: <a href="https://archive.org/details/StealthyADS" target="_blank">here</a></li>
-</ol>
-<p>End of Case.</p><hr>
-
-	
-<li><h3><a name="Challenge5">Challenge #5</a> - BSides Amman 2021 2nd Edition / Windows Forensics Workshop Case</li></h3>
-<p>CASE OVERVIEW: You have been given a system that has been used for some illegal activity were the user accessed confidential files that the user was 
-	not supposed to access. The system has two user accounts which are the main suspects involved in this case ("joker" and "IEUser"). 
-	You are required to provide answers to all the questions below by providing evidence (proof) with details and screenshots. 
-	Remember: SCREENSHOT OR IT DID NOT HAPPEN ;)
-	
-<p>All of the case files can be found <a href="https://mega.nz/folder/kdACjRiI#BE3z6CfuEP_ESzlf-M99cQ" target="_blank">here</a>.</p>
-<p>They can also be found <a href="https://github.com/ashemery/WindowsDFIR" target="_blank">here</a> and <a href="https://archive.org/download/BSidesAmman21.E01" target="_blank">here</a> too.</p>
-
-To successfully solve this challenge, a report with answers to the tasks below is required:
-<ol>
-	<li> What is the hash value for the given forensic image?
-	<li> Which user account was used to access some confidential documents?</li>
-	<li> Explain in detail what proof do you have to support your answer?</li>
-	<li> Did the user access the confidential files from a local drive or network location?</li>
-	<li> What proof do you have to support your answer?</li>
-	<li> List all the files that were accessed with full paths.</li>
-	<li> Provide two different evidence to prove that those files were truly accessed.</li>
-	<li> Which application was used to open any of the confidential document(s)?</li>
-
-	The next three questions are related to the image with the text "AnotherPassword4U" found inside the user's home directory.
-	<li> What is the full path to the files of interest? </li>
-	<li> What is the Volume Serial Number where the file exists? </li>
-	<li> What are the Modified, Accessed, and Creation (MAC) timestamps in UTC for the file? </li>
-
-	The DCode.exe application was used by one of the users. Provide evidence to the next four questions below, but, be careful, this is a tricky question!!!
-	<li> Which user do you think ran the application and what evidence do you have to support your hypothesis? </li>
-	<li> How many times was it used? </li>
-	<li> When was it last used? </li>
-	<li> Where was the application located (full path)? </li>
-</ol>
-
-<b>Important Note:</b> do not use commercial tools for your own learning benefit.<br><br></p>
-<p>End of Case.</p><hr>
-
-<li><h3><a name="Challenge6">Challenge #6</a> - Browser Policy Violation Case</li></h3>
-<p>This is another digital forensics image that was prepared to cover Windows and Browser Forensic Artifacts.<br>
-<ol>
-	<li>Files could be found: <a href="https://archive.org/details/browser-policy-violation" target="_blank">here</a></li>
-</ol>
-<p>End of Case.</p><hr>
-
-<li><h3><a name="Challenge7">Challenge #7</a> - SysInternals Case</li></h3>
-<p>The user downloaded what they thought was the SysInternals tool suite, double-clicked it, but the tools did not open and were not accessible. Since that time, the user has noticed that the system has "slowed down" and become less and less responsive.</p>
-<ol>
-    <li>Goal is to determine what happened, and when.</li>
-    <li>Files could be found here: <a href="https://mega.nz/file/fi4hlRYB#2y5NN0wnk1_dKsFDjYnpTs4nbmSbPPedeVDDKGTA1Gk" target="_blank">Mega</a>
-	    or <a href="https://archive.org/download/sysinternals-case" target="_blank">Archive</a></li>
-</ol>
-	<p><b>Special Thanks</b> to <b>Harlan Carvey</b> for helping form this case. Please check his amazing work <a href="http://windowsir.blogspot.com/" target="_blank">here</a>.</p>
-<p>End of Case.</p><hr>
-
-<li><h3><a name="Challenge8">Challenge #8</a> - NTFS File System Case</li></h3>
-<p>In this case you are required to find all the data and files that have been hidden using some of the NTFS file system capabilities.</p>
-<ol>
-	<li>E01 for the drive could be found: <a href="https://archive.org/details/ntfs-hidden-files" target="_blank">here</a></li>
-	<li>There are 5 hidden things for you to find!</li>
-	<li>Explain how these files were hidden</li>
-	<li>For more detailed instructions, please check this case under cases at <a href="https://academy.cyber5w.com/collections/case-studies" target="_blank">here</a></li>
-</ol>
-<p>End of Case.</p><hr>
-
-<li><h3><a name="Challenge9">Challenge #9</a> - Encrypt Them All Case</li></h3>
-<p>In this case you are required to decrypt all the data and files that have been encrypted using different crypto methods.</p>
-<ol>
-	<li>E01 for the drive could be found: <a href="https://archive.org/details/anti-forensics-case-2" target="_blank">here</a></li>
-	<li>#1: Lost in Space: <p>We noticed that the whole communication started with a README file within the users documents directory. Unfortunately, this file seems to be encrypted with AES and we do not have the password to decrypt it. You would either need to search the cache for the communication or try to recover the file before it was encrypted. It seems this file leads to the solution of our next requirement.</p></li>
-	<li>#2: Do Not Be Deceived!: <p>It seems Jane has been using a volume with full disk encryption (Bitlocker). It has been applied to a volume named R2D2. You are required to decrypt this volume and find what was hidden within it.</p></li>
-    <li>#3: "Your Focus Determines Your Reality.": <p>One of the messages sent to the unknown part seemed to be using asymmetric encryption with a Public/Private key. Since we were able to acquire an image of Jane’s system, you should be able to extract these keys and use them to decrypt the message. The message which has been shared with our unknown third party, is within the keys file within the user’s download directory. You need to decrypt this file in order to get the secret message. Do you know what this was used for?</p></li>
-	<li>For more detailed instructions, please check this case under cases at <a href="https://academy.cyber5w.com/collections/case-studies" target="_blank">here</a></li>
-</ol>
-<p>End of Case.</p><hr>
-
-<li><h3><a name="Challenge10">Challenge #10</a> - Meeting Location Case</li></h3>
-<p>Our suspect Max, seems to be part of a foreign intelligence group and our intelligence team has been tracking him for months now. It seems Max has agreed to meet with an unknown party at some location. After Max left his apartment, we were able to acquire an image of his system. Unfortunately, when we did our investigation, we did not find anything. We are sure that Max has no other system and this is the only system he uses. We need your help with this investigation. The faster you are able to retrieve the info, the quicker we will be able to stop their next operations.</p>
-<ol>
-	<li>E01 for the drive could be found: <a href="https://archive.org/details/anti-forensics-case-4" target="_blank">here</a></li>
-	<li>Deliverable #1: Where is the Evidence?<p>You need to find answers with explanations to the following:</p>
-        <ul>
-            <li>What is Max using to hide his activity?</li>
-            <li>Find and restore the methods/tools/techniques/etc that he is using. Note: This might require data recovery/carving</li>
-        </ul>
-    </li>
-	<li>Deliverable #2: Where are they Meeting?<p>After you have found the methods that Max has been using to hide his tracks, you are required to:</p>
-        <ul>
-            <li>Find out what Max was searching for based on analyzing the browser history.</li>
-            <li>We believe that Max received the information about the meeting location in an encrypted file. Search for that file and after decrypting the file (if needed), determine the meeting location.</li>
-            <li>What was the name of the file that has the meeting location?</li>
-            <li>From where did Max get the meeting location (URL, chat, email, etc)?</li>
-        </ul>
-    </li>
-	<li>Deliverable #3: Reflection<p>Reflect on what you learned from this case.</p></li>
-	<li>For more detailed instructions, please check this case under cases at <a href="https://academy.cyber5w.com/collections/case-studies" target="_blank">here</a></li>
-</ol>
-<p>End of Case.</p><hr>
-
-<li><h3><a name="Challenge11">Challenge #11</a> - Where Did Administrator Go?</li></h3>
-<p>The ThreatSim domain administrator's files are gone and we do not know what happened or how!<br>
-<ol>
-	<li>System Image: <a href="https://archive.org/details/where-did-administrator-go" target="_blank">here</a></li>
-	<li>Hashes: <a href="https://mega.nz/file/8BBDWBTR#H-g5OvBwtYIrzh0ldhwaGIaEXtUc98JwSnNI6GfP0Ic" target="_blank">here</a></li>
-	<li>Other download URLs (soon) could be found here: <a href="https://www.cyber5w.com/" target="_blank">here</a></li>
-</ol>
-
-<li>You are required to find what happened to this system and how?</li></p>
-
-<p>End of Case.</p><hr>	
-
-<li><h3><a name="Memory01">Memory Forensics #01</a> - RansomCare Investigation Case 1</li></h3>
-<p>In this case you are required analyze a memory dump of a Windows 10 Pro system that has been hit with RansomCare.</p>
-<ol>
-	<li>E01 for the Memory Dump could be found: <a href="https://archive.org/details/ransomcare-memdump1" target="_blank">here</a></li>
-	<li>Find RansomCare's code, dump it. and explain what happened to the victim system.</p></li>
-	<li>For more details on RansomCare's capabilities, please check our adversary simulation system "TARIQ" at <a href="https://www.advemu.com/" target="_blank">here</a></li>
-</ol>
-<p>End of Case.</p><hr>
-
-<li><h3><a name="Unallocated01">Unallocated Disk Space #01</a> - Investigation Case 1</li></h3>
-<p>We have a system that has been compromised by a malware and the only evidence we have is the system's Unallocated disk space!</p>
-<ol>
-	<li>The UNALLOCATED Disk Space file can be found: <a href="https://archive.org/details/unallocated-case1.7z" target="_blank">here</a></li>
-	<li>Use all your skills to investigate and explain what happened to the victim's system.</p></li>
-	<li>For more detailed instructions, please check this case under the Data Recovery Course at <a href="https://academy.cyber5w.com/" target="_blank">CYBER 5W</a></li>
-</ol>
-<p>End of Case.</p><hr>
-
-<li><h3><a name="LinuxForensics">Linux Forensic Cases</a></li></h3>
-These are four different cases to cover Linux forensic investigations and a brief could be found below:
-<ol>
-        <li>Case1: Compromised Web Server</li>
-        <li>Case2: Compromised Hadoop (HDFS) Cluster</li>
-        <li>Case3: Attacker's Kali Linux System</li>
-        <li>Case4: Investigating/Hunting Hidden Processes</li>
-</ol>
-
-All case files could be found <a href="https://linuxdfir.ashemery.com/" target="_blank">here</a></li>
-</ol>
-<p>End of Summary.</p><hr>
-
+<html data-theme="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="Free digital forensic challenge images for hands-on investigation and research." name="description"/><meta content="Ali Hadi" name="author"/><meta content="dark light" name="color-scheme"/><title>DFIR datasets | Ali Hadi</title><link href="assets/mark.svg" rel="icon" type="image/svg+xml"/><link href="ashemery.xml" rel="alternate" title="Ali Hadi RSS" type="application/rss+xml"/><script src="assets/preferences.js"></script><link href="assets/site.css" rel="stylesheet"/><script defer="" src="assets/search-index.js"></script><script defer="" src="assets/site.js"></script></head>
+<body data-page="dfir"><a class="skip-link" href="#main">Skip to content</a><canvas aria-hidden="true" id="ambient"></canvas><div aria-hidden="true" id="scroll-progress"></div><header class="site-header"><div class="nav-shell"><a aria-label="Ali Hadi home" class="brand" href="index.html"><span aria-hidden="true" class="brand-mark">A<span>H</span><i></i></span><span class="brand-text">ALI HADI<small>DFIR / RESEARCH</small></span></a><button aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation" class="icon-button mobile-toggle" hidden="" id="nav-toggle" type="button">☰</button><nav aria-label="Primary navigation" id="site-nav"><a href="index.html">Home</a><a href="courses.html">Courses</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a aria-current="page" href="dfir.html">Datasets</a><a href="bio.html">Bio</a><a href="misc.html">Resources</a><a href="contact.html">Contact</a></nav><div class="nav-actions"><button aria-label="Search website" class="icon-button" hidden="" id="search-open" title="Search website (Ctrl or Command + K)" type="button">⌕</button><button aria-label="Change color theme" class="icon-button" hidden="" id="theme-toggle" type="button">◐</button><button aria-label="Pause background animation" class="icon-button" hidden="" id="motion-toggle" type="button">Ⅱ</button></div></div></header>
+<main class="wrap" id="main"><section class="page-hero"><div aria-hidden="true" class="hero-gridlines"></div><div class="page-hero-inner"><div><p class="eyebrow"><span class="signal"></span> OPEN DATA / INVESTIGATION LABS</p><h1>The evidence library<span class="period">.</span></h1><p class="lead">Free digital forensic challenge images for hands-on investigation and research.</p></div><div aria-hidden="true" class="page-code"><span>AH / 05</span><b>0x05</b><span>KNOWLEDGE BASE</span></div></div></section><aside class="notice"><div class="notice-icon">i</div><div>
+<h2 id="usage-title">A note on usage, credit &amp; writeups</h2>
+<p>If you have any questions, comments, or feedback, feel free to reach out, and I’ll do my best to respond when time permits. You’re welcome to use my publicly shared work for training, research, presentations, or educational purposes, completely free of charge. I only ask that you give appropriate credit and, if possible, let me know so I can keep track of how my work is being used. Regarding dataset reports, solutions, and writeups, I’m currently unable to provide these materials due to other commitments. Please refer to publicly available community writeups and kindly avoid requesting these materials until further notice. Thank you for your understanding and support!</p>
+</div></aside><div class="filterbar" data-filterbar="" hidden=""><label class="searchbox"><span aria-hidden="true">⌕</span><input aria-label="Search datasets" data-filter-input="" placeholder="Find a case, artifact or technique…" type="search"/></label><div aria-label="Filter categories" class="filter-tabs" role="group"><button aria-pressed="true" data-category="all" type="button">All cases</button><button aria-pressed="false" data-category="windows" type="button">Windows</button><button aria-pressed="false" data-category="linux" type="button">Linux</button><button aria-pressed="false" data-category="memory" type="button">Memory</button><button aria-pressed="false" data-category="anti" type="button">Anti-forensics</button><button aria-pressed="false" data-category="filesystem" type="button">File system</button></div><div class="filter-meta"><span data-filter-count="" role="status"></span><button class="text-button" data-clear-filter="" type="button">Clear filters</button></div></div><div class="library-layout"><div><aside class="section-nav"><p class="eyebrow">ON THIS PAGE</p><a href="#Challenge1">Challenge #1 · Web Server Case</a><a href="#Challenge2">Challenge #2 · User Policy Violation Case</a><a href="#Challenge3">Challenge #3 · Mystery Hacked System</a><a href="#Challenge4">Challenge #4 · Launching Attacks from Alternate Data Streams</a><a href="#Challenge5">Challenge #5 · BSides Amman 2021 — Windows Forensics Workshop</a><a href="#Challenge6">Challenge #6 · Browser Policy Violation Case</a><a href="#Challenge7">Challenge #7 · SysInternals Case</a><a href="#Challenge8">Challenge #8 · NTFS File System Case</a><a href="#Challenge9">Challenge #9 · Encrypt Them All Case</a><a href="#Challenge10">Challenge #10 · Meeting Location Case</a><a href="#Challenge11">Challenge #11 · Where Did Administrator Go?</a><a href="#Memory01">Memory Forensics #01 · RansomCare Investigation Case 1</a><a href="#Unallocated01">Unallocated Disk Space #01 · Unallocated Disk Space — Investigation Case 1</a><a href="#LinuxForensics">Linux Forensics · Linux Forensic Cases</a></aside></div><section aria-label="Dataset collections" class="case-list" id="dataset-index"><div class="library-caption"><span class="eyebrow">CASE FILES / 14 COLLECTIONS</span><div class="small-actions" data-case-actions="" hidden=""><button data-expand-cases="true" type="button">Expand all</button><button data-expand-cases="false" type="button">Collapse all</button></div></div><article aria-labelledby="Challenge1-title" class="case-card" data-filter-item="" data-group="linux memory" id="Challenge1"><div class="case-top"><span class="case-num">01</span><div><p class="eyebrow">Challenge #1</p><h2 id="Challenge1-title">Web Server Case</h2></div><a aria-label="Link to Challenge #1" class="anchor-link" href="#Challenge1">#</a></div><ul class="tags"><li>Incident response</li><li>Disk &amp; memory</li></ul><p>A company’s web server has been breached through its website. Our team arrived just in time to acquire a forensic image of the running system and its memory for further analysis.</p><div class="downloads">
+<h3>Dataset downloads</h3>
+<ul class="download-links">
+<li><a href="https://archive.org/details/dfir-case1" rel="noopener noreferrer" target="_blank">Complete case · Internet Archive</a></li>
+<li><a href="https://mega.co.nz/#!0FY2jC6C!IrWGIEicYrlodQnfttXLhbCFD551plWigzd097ue25s" rel="noopener noreferrer" target="_blank">System image · MEGA</a></li>
+<li><a href="https://mega.co.nz/#!1UpjkTab!RP_QeooLaxA7bixLxkHLIqhWKfQ9G_0M58NSUchRn68" rel="noopener noreferrer" target="_blank">System memory · MEGA</a></li>
+<li><a href="https://mega.co.nz/#!FFZHBZxI!7vGrnQzN4ZK_XwcKBu8mQKzIKcdE7tM3rQ_zTqJQ6-U" rel="noopener noreferrer" target="_blank">Hashes · MEGA</a></li>
+<li><a href="https://mega.nz/file/ZRBlyITI#HcnwqU3DgSHbsSoSlUGxgMwzFexLSk5sZn6oXMd4PVA" rel="noopener noreferrer" target="_blank">Passwords · MEGA</a></li>
 </ul>
-
-		</div>
-	</div>
-
-
-	<div id="credits">
-		<p>Copyright &copy; 2011-2025, Ali Hadi | Design by <a href="https://andreasviklund.com/">Andreas Viklund</a> | <a href="sitemap.html">Site Map</a> | <a href="ashemery.xml">RSS Feeds</a>.</p>
-	</div>
-	
-</div>
-</body>
-</html>
+<p class="muted">The original MEGA uploads are available as alternative downloads.</p>
+</div><details class="case-details"><summary>Investigation brief &amp; tasks <span aria-hidden="true">+</span></summary><div class="case-body">
+<h3>Investigation tasks</h3>
+<p>Prepare a report answering the following questions:</p><ol>
+<li>What types of attacks were performed on the system?</li>
+<li>How many users did the attacker(s) add to the system, and how were they added?</li>
+<li>What files, tools, information, or other artifacts did the attacker(s) leave behind? Assume our team arrived before the attacker(s) could clean up and cover their tracks.</li>
+<li>What software was installed on the system, and was it installed by the attacker(s)?</li>
+<li>Using memory forensics, can you identify the type of shellcode used?</li>
+<li>What is the timeline of all events that occurred on the system?</li>
+<li>What is your hypothesis for the case, and what approach did you take to solve it?</li>
+<li>Is there anything else you would like to add?</li>
+</ol><p class="case-note"><strong>Bonus question:</strong> Which directories and files were added by the attacker(s)? List them all and provide evidence.</p><p class="case-note"><strong>Important:</strong> For your own learning benefit, do not use commercial tools.</p>
+</div></details></article><article aria-labelledby="Challenge2-title" class="case-card" data-filter-item="" data-group="windows filesystem" id="Challenge2"><div class="case-top"><span class="case-num">02</span><div><p class="eyebrow">Challenge #2</p><h2 id="Challenge2-title">User Policy Violation Case</h2></div><a aria-label="Link to Challenge #2" class="anchor-link" href="#Challenge2">#</a></div><ul class="tags"><li>Windows</li><li>File system</li></ul><p>This digital forensic image was prepared to cover a full Windows Forensics course.</p><div class="downloads">
+<h3>Dataset downloads</h3>
+<ul class="download-links">
+<li><a href="https://mega.nz/file/1NR3BSSY#xXrNXsjdHYqxnbRacG7GwIaSpVk_HEHimDRucThw6OM" rel="noopener noreferrer" target="_blank">System image · MEGA</a></li>
+<li><a href="https://mega.nz/file/IRADXKra#sztLoSdfE2OvqbssvGoyBP3fQ1GB_hZQA7zybxjCvng" rel="noopener noreferrer" target="_blank">Hashes &amp; password · MEGA</a></li>
+<li><a href="https://archive.org/details/4orensics.case2.7z" rel="noopener noreferrer" target="_blank">Alternative · Internet Archive</a></li>
+</ul>
+</div><details class="case-details"><summary>Investigation brief &amp; tasks <span aria-hidden="true">+</span></summary><div class="case-body">
+<h3>Learning objectives</h3>
+<ol>
+<li>File carving, custom carving, and keyword searching</li>
+<li>NTFS file system forensics</li>
+<li>In-depth Windows Registry forensics: system and user hives<ul><li>SYSTEM</li><li>SOFTWARE</li><li>SAM</li><li>NTUSER.DAT</li><li>USRCLASS.DAT</li></ul></li>
+<li>Other Windows artifacts: LNK files, Jump Lists, Libraries, etc.</li>
+<li>Application Compatibility Cache (ShimCache)</li>
+<li>Windows Search (Search Charm)</li>
+<li>Thumbnail caches</li>
+<li>Prefetch files</li>
+<li>Recycle Bin artifacts</li>
+<li>USB forensics</li>
+<li>Event analysis</li>
+<li>Email forensics: web and Outlook</li>
+<li>Browser forensics: Internet Explorer and Google Chrome</li>
+<li>Skype forensics</li>
+</ol><p>This image covers a broad range of Windows system artifacts you may encounter in investigations.</p>
+</div></details></article><article aria-labelledby="Challenge3-title" class="case-card" data-filter-item="" data-group="windows" id="Challenge3"><div class="case-top"><span class="case-num">03</span><div><p class="eyebrow">Challenge #3</p><h2 id="Challenge3-title">Mystery Hacked System</h2></div><a aria-label="Link to Challenge #3" class="anchor-link" href="#Challenge3">#</a></div><ul class="tags"><li>Windows</li><li>Intrusion investigation</li></ul><p>This image was prepared for a Windows and File System Forensics course. It is a bit of a mystery, so I won’t give away too many clues about what you can learn — but there is plenty to discover!</p><div class="downloads">
+<h3>Dataset downloads</h3>
+<ul class="download-links">
+<li><a href="https://mega.nz/file/VEAXzYST#XQVZokcatOOciD6uU_cCVCmgUt7px3y6ljgB93kq4fk" rel="noopener noreferrer" target="_blank">System image · MEGA</a></li>
+<li><a href="https://mega.nz/file/8BBDWBTR#H-g5OvBwtYIrzh0ldhwaGIaEXtUc98JwSnNI6GfP0Ic" rel="noopener noreferrer" target="_blank">Hashes · MEGA</a></li>
+<li><a href="https://mega.nz/file/cIpCgbxB#-hQeqYs3PP8FyldO20NxIUTokPV7TVGFIQKvLc7yAeQ" rel="noopener noreferrer" target="_blank">Password · MEGA</a></li>
+<li><a href="https://archive.org/details/windows8.1challenge3.001.7z" rel="noopener noreferrer" target="_blank">Alternative · Internet Archive</a></li>
+</ul>
+</div><details class="case-details"><summary>Investigation brief &amp; tasks <span aria-hidden="true">+</span></summary><div class="case-body">
+<h3>Investigation tasks</h3>
+<p>One day, an IT department employee arrived at work to find the message below in a file on their system and immediately reported it to you.</p>
+<figure><img alt="Message discovered on the compromised system in Challenge 3" loading="lazy" src="images/catchme.png"/><figcaption>Message found on the system.</figcaption></figure><ol>
+<li>How was this system hacked? What is your hypothesis?</li>
+<li>What evidence did you find to support your hypothesis?</li>
+<li>How did you approach and solve the case? Write a report.</li>
+<li>Is there anything else you would like to add?</li>
+</ol>
+</div></details></article><article aria-labelledby="Challenge4-title" class="case-card" data-filter-item="" data-group="windows filesystem anti" id="Challenge4"><div class="case-top"><span class="case-num">04</span><div><p class="eyebrow">Challenge #4</p><h2 id="Challenge4-title">Launching Attacks from Alternate Data Streams</h2></div><a aria-label="Link to Challenge #4" class="anchor-link" href="#Challenge4">#</a></div><ul class="tags"><li>NTFS</li><li>Anti-forensics</li></ul><p>This forensic image was prepared to explore the use and detection of NTFS Alternate Data Streams (ADS).</p><div class="downloads">
+<h3>Dataset downloads</h3>
+<ul class="download-links">
+<li><a href="https://mega.nz/file/cVxUTJQa#VuAVSoAFi5-LagovNTz7F22HeThO_viP91WA-ysv6S0" rel="noopener noreferrer" target="_blank">Forensic image · MEGA</a></li>
+<li><a href="https://mega.nz/file/1JZH3QSI#yJnKOJ9_84egC19zHziA-yrbXYbWSFmKv5dx6KyJlJI" rel="noopener noreferrer" target="_blank">Hashes · MEGA</a></li>
+<li><a href="https://mega.nz/file/ZQARHYhZ#1FoI2pzY1r6Ioh8Uu17U1eSntZ73UE2nkIMX-3cogyM" rel="noopener noreferrer" target="_blank">File list · MEGA</a></li>
+<li><a href="https://archive.org/details/StealthyADS" rel="noopener noreferrer" target="_blank">Alternative · Internet Archive</a></li>
+</ul>
+</div><details class="case-details"><summary>Investigation brief &amp; tasks <span aria-hidden="true">+</span></summary><div class="case-body">
+<h3>Learning objectives</h3>
+<ol>
+<li>Hiding executable files in ADS</li>
+<li>Running malicious executables from ADS</li>
+<li>Checking whether Windows Defender or other antivirus tools scan ADS</li>
+<li>Hiding malicious executables in stealthy ADS</li>
+<li>Identifying how all of the above methods can be detected</li>
+</ol>
+</div></details></article><article aria-labelledby="Challenge5-title" class="case-card" data-filter-item="" data-group="windows" id="Challenge5"><div class="case-top"><span class="case-num">05</span><div><p class="eyebrow">Challenge #5</p><h2 id="Challenge5-title">BSides Amman 2021 — Windows Forensics Workshop</h2></div><a aria-label="Link to Challenge #5" class="anchor-link" href="#Challenge5">#</a></div><ul class="tags"><li>Windows</li><li>Workshop · 2nd edition</li></ul><p>You have been given a system used for unauthorized activity in which confidential files were accessed. The two user accounts, “joker” and “IEUser,” are the main suspects. Answer all questions with detailed evidence and screenshots.</p><div class="downloads">
+<h3>Dataset downloads</h3>
+<ul class="download-links">
+<li><a href="https://mega.nz/folder/kdACjRiI#BE3z6CfuEP_ESzlf-M99cQ" rel="noopener noreferrer" target="_blank">Case files · MEGA</a></li>
+<li><a href="https://github.com/ashemery/WindowsDFIR" rel="noopener noreferrer" target="_blank">Case repository · GitHub</a></li>
+<li><a href="https://archive.org/download/BSidesAmman21.E01" rel="noopener noreferrer" target="_blank">Case files · Internet Archive</a></li>
+</ul>
+</div><details class="case-details"><summary>Investigation brief &amp; tasks <span aria-hidden="true">+</span></summary><div class="case-body">
+<p class="case-note"><strong>Remember:</strong> SCREENSHOT OR IT DID NOT HAPPEN ;)</p><h3>Investigation tasks</h3>
+<p>Prepare a report answering the following questions:</p><ol>
+<li>What is the hash value of the given forensic image?</li>
+<li>Which user account was used to access confidential documents?</li>
+<li>Explain in detail what evidence supports your answer.</li>
+<li>Did the user access the confidential files from a local drive or a network location?</li>
+<li>What evidence supports your answer?</li>
+<li>List all the files that were accessed, including their full paths.</li>
+<li>Provide two different pieces of evidence to prove that those files were accessed.</li>
+<li>Which application was used to open any of the confidential documents?</li>
+</ol><p>The next three questions relate to the image containing the text <code>AnotherPassword4U</code>, found inside the user’s home directory.</p><ol start="9"><li>What is the full path to the files of interest?</li><li>What is the volume serial number where the file exists?</li><li>What are the modified, accessed, and creation (MAC) timestamps in UTC for the file?</li></ol><p>One of the users used <code>DCode.exe</code>. Provide evidence for the next four questions, but be careful — this is a tricky question!</p><ol start="12"><li>Which user do you think ran the application, and what evidence supports your hypothesis?</li><li>How many times was it used?</li><li>When was it last used?</li><li>Where was the application located (full path)?</li></ol><p class="case-note"><strong>Important:</strong> For your own learning benefit, do not use commercial tools.</p>
+</div></details></article><article aria-labelledby="Challenge6-title" class="case-card" data-filter-item="" data-group="windows" id="Challenge6"><div class="case-top"><span class="case-num">06</span><div><p class="eyebrow">Challenge #6</p><h2 id="Challenge6-title">Browser Policy Violation Case</h2></div><a aria-label="Link to Challenge #6" class="anchor-link" href="#Challenge6">#</a></div><ul class="tags"><li>Windows</li><li>Browser forensics</li></ul><p>This digital forensic image was prepared to cover Windows and browser forensic artifacts.</p><div class="downloads">
+<h3>Dataset downloads</h3>
+<ul class="download-links">
+<li><a href="https://archive.org/details/browser-policy-violation" rel="noopener noreferrer" target="_blank">Case files · Internet Archive</a></li>
+</ul>
+</div><details class="case-details"><summary>Investigation brief &amp; tasks <span aria-hidden="true">+</span></summary><div class="case-body">
+</div></details></article><article aria-labelledby="Challenge7-title" class="case-card" data-filter-item="" data-group="windows" id="Challenge7"><div class="case-top"><span class="case-num">07</span><div><p class="eyebrow">Challenge #7</p><h2 id="Challenge7-title">SysInternals Case</h2></div><a aria-label="Link to Challenge #7" class="anchor-link" href="#Challenge7">#</a></div><ul class="tags"><li>Windows</li><li>Incident investigation</li></ul><p>The user downloaded what they thought was the Sysinternals tool suite and double-clicked it, but the tools did not open and were not accessible. Since then, the system has become increasingly slow and unresponsive.</p><div class="downloads">
+<h3>Dataset downloads</h3>
+<ul class="download-links">
+<li><a href="https://mega.nz/file/fi4hlRYB#2y5NN0wnk1_dKsFDjYnpTs4nbmSbPPedeVDDKGTA1Gk" rel="noopener noreferrer" target="_blank">Case files · MEGA</a></li>
+<li><a href="https://archive.org/download/sysinternals-case" rel="noopener noreferrer" target="_blank">Alternative · Internet Archive</a></li>
+</ul>
+</div><details class="case-details"><summary>Investigation brief &amp; tasks <span aria-hidden="true">+</span></summary><div class="case-body">
+<h3>Investigation objective</h3>
+<p>Determine what happened and when.</p><p><strong>Special thanks</strong> to Harlan Carvey for helping develop this case. Explore his work on the <a href="http://windowsir.blogspot.com/" rel="noopener noreferrer" target="_blank">Windows Incident Response blog</a>.</p>
+</div></details></article><article aria-labelledby="Challenge8-title" class="case-card" data-filter-item="" data-group="filesystem windows anti" id="Challenge8"><div class="case-top"><span class="case-num">08</span><div><p class="eyebrow">Challenge #8</p><h2 id="Challenge8-title">NTFS File System Case</h2></div><a aria-label="Link to Challenge #8" class="anchor-link" href="#Challenge8">#</a></div><ul class="tags"><li>NTFS</li><li>Anti-forensics</li></ul><p>Find all the data and files hidden using NTFS file system capabilities.</p><div class="downloads">
+<h3>Dataset downloads</h3>
+<ul class="download-links">
+<li><a href="https://archive.org/details/ntfs-hidden-files" rel="noopener noreferrer" target="_blank">E01 disk image · Internet Archive</a></li>
+</ul>
+</div><details class="case-details"><summary>Investigation brief &amp; tasks <span aria-hidden="true">+</span></summary><div class="case-body">
+<h3>Investigation tasks</h3>
+<ol>
+<li>There are five hidden things for you to find!</li>
+<li>Explain how the files were hidden.</li>
+</ol><p>For more detailed instructions, see the <a href="https://academy.cyber5w.com/collections/case-studies" rel="noopener noreferrer" target="_blank">CYBER 5W case studies</a>.</p>
+</div></details></article><article aria-labelledby="Challenge9-title" class="case-card" data-filter-item="" data-group="anti windows" id="Challenge9"><div class="case-top"><span class="case-num">09</span><div><p class="eyebrow">Challenge #9</p><h2 id="Challenge9-title">Encrypt Them All Case</h2></div><a aria-label="Link to Challenge #9" class="anchor-link" href="#Challenge9">#</a></div><ul class="tags"><li>Encryption</li><li>Anti-forensics</li></ul><p>Decrypt the data and files that have been encrypted using different cryptographic methods.</p><div class="downloads">
+<h3>Dataset downloads</h3>
+<ul class="download-links">
+<li><a href="https://archive.org/details/anti-forensics-case-2" rel="noopener noreferrer" target="_blank">E01 disk image · Internet Archive</a></li>
+</ul>
+</div><details class="case-details"><summary>Investigation brief &amp; tasks <span aria-hidden="true">+</span></summary><div class="case-body">
+<h3>Investigation tasks</h3>
+<ol>
+<li><strong>Lost in Space</strong><p>The communication started with a README file in the user’s Documents directory. The file appears to be encrypted with AES, and we do not have the password. Search the cache for the communication or attempt to recover the file before it was encrypted. This file appears to lead to the solution of the next requirement.</p></li>
+<li><strong>Do Not Be Deceived!</strong><p>Jane appears to have been using full-disk encryption (BitLocker) on a volume named <code>R2D2</code>. Decrypt this volume and determine what was hidden within it.</p></li>
+<li><strong>“Your Focus Determines Your Reality.”</strong><p>One of the messages sent to an unknown party appears to use asymmetric encryption with a public/private key pair. Using the acquired image of Jane’s system, extract the keys and use them to decrypt the message. The message shared with the unknown third party is in the keys file in the user’s Downloads directory. Decrypt the file to retrieve the secret message. Do you know what it was used for?</p></li>
+</ol><p>For more detailed instructions, see the <a href="https://academy.cyber5w.com/collections/case-studies" rel="noopener noreferrer" target="_blank">CYBER 5W case studies</a>.</p>
+</div></details></article><article aria-labelledby="Challenge10-title" class="case-card" data-filter-item="" data-group="anti windows" id="Challenge10"><div class="case-top"><span class="case-num">10</span><div><p class="eyebrow">Challenge #10</p><h2 id="Challenge10-title">Meeting Location Case</h2></div><a aria-label="Link to Challenge #10" class="anchor-link" href="#Challenge10">#</a></div><ul class="tags"><li>Data recovery</li><li>Anti-forensics</li></ul><p>Our suspect, Max, appears to be part of a foreign intelligence group and has been tracked for months. He has apparently agreed to meet with an unknown party at an undisclosed location. After he left his apartment, we acquired an image of his system, but our initial investigation found nothing. We believe this is the only system he uses. We need your help: the sooner you recover the information, the sooner we can stop their next operations.</p><div class="downloads">
+<h3>Dataset downloads</h3>
+<ul class="download-links">
+<li><a href="https://archive.org/details/anti-forensics-case-4" rel="noopener noreferrer" target="_blank">E01 disk image · Internet Archive</a></li>
+</ul>
+</div><details class="case-details"><summary>Investigation brief &amp; tasks <span aria-hidden="true">+</span></summary><div class="case-body">
+<h3>Deliverables</h3>
+<ol>
+<li><strong>Where is the evidence?</strong><p>Answer the following questions with explanations:</p><ul><li>What is Max using to hide his activity?</li><li>Find and restore the methods, tools, or techniques he is using. This may require data recovery or carving.</li></ul></li>
+<li><strong>Where are they meeting?</strong><p>After identifying the methods Max has been using to hide his tracks:</p><ul><li>Determine what Max was searching for by analyzing the browser history.</li><li>Find the file believed to contain the meeting location and decrypt it if necessary to identify the location.</li><li>What was the name of the file containing the meeting location?</li><li>Where did Max obtain the meeting location (URL, chat, email, etc.)?</li></ul></li>
+<li><strong>Reflection</strong><p>Reflect on what you learned from this case.</p></li>
+</ol><p>For more detailed instructions, see the <a href="https://academy.cyber5w.com/collections/case-studies" rel="noopener noreferrer" target="_blank">CYBER 5W case studies</a>.</p>
+</div></details></article><article aria-labelledby="Challenge11-title" class="case-card" data-filter-item="" data-group="windows" id="Challenge11"><div class="case-top"><span class="case-num">11</span><div><p class="eyebrow">Challenge #11</p><h2 id="Challenge11-title">Where Did Administrator Go?</h2></div><a aria-label="Link to Challenge #11" class="anchor-link" href="#Challenge11">#</a></div><ul class="tags"><li>Windows</li><li>Domain investigation</li></ul><p>The ThreatSim domain administrator’s files are gone, and we do not know what happened or how!</p><div class="downloads">
+<h3>Dataset downloads</h3>
+<ul class="download-links">
+<li><a href="https://archive.org/details/where-did-administrator-go" rel="noopener noreferrer" target="_blank">System image · Internet Archive</a></li>
+<li><a href="https://mega.nz/file/8BBDWBTR#H-g5OvBwtYIrzh0ldhwaGIaEXtUc98JwSnNI6GfP0Ic" rel="noopener noreferrer" target="_blank">Hashes · MEGA</a></li>
+</ul>
+</div><details class="case-details"><summary>Investigation brief &amp; tasks <span aria-hidden="true">+</span></summary><div class="case-body">
+<h3>Investigation objective</h3>
+<p>Determine what happened to this system and how it happened.</p><p>Additional download locations are planned through <a href="https://www.cyber5w.com/" rel="noopener noreferrer" target="_blank">CYBER 5W</a>.</p>
+</div></details></article><article aria-labelledby="Memory01-title" class="case-card" data-filter-item="" data-group="memory windows" id="Memory01"><div class="case-top"><span class="case-num">12</span><div><p class="eyebrow">Memory Forensics #01</p><h2 id="Memory01-title">RansomCare Investigation Case 1</h2></div><a aria-label="Link to Memory Forensics #01" class="anchor-link" href="#Memory01">#</a></div><ul class="tags"><li>Memory forensics</li><li>Windows 10 Pro</li></ul><p>Analyze a memory dump of a Windows 10 Pro system that has been hit with RansomCare.</p><div class="downloads">
+<h3>Dataset downloads</h3>
+<ul class="download-links">
+<li><a href="https://archive.org/details/ransomcare-memdump1" rel="noopener noreferrer" target="_blank">E01 memory dump · Internet Archive</a></li>
+</ul>
+</div><details class="case-details"><summary>Investigation brief &amp; tasks <span aria-hidden="true">+</span></summary><div class="case-body">
+<h3>Investigation objective</h3>
+<p>Locate RansomCare’s code, dump it, and explain what happened to the victim system.</p><p>For more on RansomCare’s capabilities, see our adversary simulation system, <a href="https://www.advemu.com/" rel="noopener noreferrer" target="_blank">TARIQ</a>.</p>
+</div></details></article><article aria-labelledby="Unallocated01-title" class="case-card" data-filter-item="" data-group="filesystem" id="Unallocated01"><div class="case-top"><span class="case-num">13</span><div><p class="eyebrow">Unallocated Disk Space #01</p><h2 id="Unallocated01-title">Unallocated Disk Space — Investigation Case 1</h2></div><a aria-label="Link to Unallocated Disk Space #01" class="anchor-link" href="#Unallocated01">#</a></div><ul class="tags"><li>Data recovery</li><li>Unallocated space</li></ul><p>A system has been compromised by malware, and the only evidence available is its unallocated disk space.</p><div class="downloads">
+<h3>Dataset downloads</h3>
+<ul class="download-links">
+<li><a href="https://archive.org/details/unallocated-case1.7z" rel="noopener noreferrer" target="_blank">Unallocated disk space · Internet Archive</a></li>
+</ul>
+</div><details class="case-details"><summary>Investigation brief &amp; tasks <span aria-hidden="true">+</span></summary><div class="case-body">
+<h3>Investigation objective</h3>
+<p>Use all your forensic skills to investigate and explain what happened to the victim system.</p><p>For more detailed instructions, see the Data Recovery course at <a href="https://academy.cyber5w.com/" rel="noopener noreferrer" target="_blank">CYBER 5W</a>.</p>
+</div></details></article><article aria-labelledby="LinuxForensics-title" class="case-card" data-filter-item="" data-group="linux" id="LinuxForensics"><div class="case-top"><span class="case-num">14</span><div><p class="eyebrow">Linux Forensics</p><h2 id="LinuxForensics-title">Linux Forensic Cases</h2></div><a aria-label="Link to Linux Forensics" class="anchor-link" href="#LinuxForensics">#</a></div><ul class="tags"><li>Linux</li><li>Four cases</li></ul><p>Four separate cases covering Linux forensic investigations.</p><div class="downloads">
+<h3>Dataset downloads</h3>
+<ul class="download-links">
+<li><a href="https://linuxdfir.ashemery.com/" rel="noopener noreferrer" target="_blank">Linux DFIR case collection</a></li>
+</ul>
+</div><details class="case-details"><summary>Investigation brief &amp; tasks <span aria-hidden="true">+</span></summary><div class="case-body">
+<h3>Case collection</h3>
+<ol>
+<li>Compromised Web Server</li>
+<li>Compromised Hadoop (HDFS) Cluster</li>
+<li>Attacker’s Kali Linux System</li>
+<li>Investigating / Hunting Hidden Processes</li>
+</ol>
+</div></details></article><p class="empty-state" data-filter-empty="" hidden="">No matching cases. Try a different keyword or category.</p></section></div></main>
+<footer class="site-footer"><div class="wrap footer-inner"><div><a class="footer-brand" href="index.html">ALI HADI<span>.</span></a><p>Digital forensics · Incident response · Adversary simulation</p></div><nav aria-label="Footer navigation" class="footer-links"><a href="news.html">Updates</a><a href="sitemap.html">Site map</a><a href="ashemery.xml">RSS feed</a><a href="contact.html">Contact</a><a href="https://github.com/ashemery">GitHub</a></nav></div><div class="wrap footer-bottom"><span>© 2011–2026 Ali Hadi.</span><span class="footer-separator" aria-hidden="true">|</span><a class="footer-disclosure" href="misc.html#about-this-website">About this website · AI disclosure</a></div></footer>
+<button aria-label="Back to top" class="back-top icon-button" hidden="" id="back-top" type="button">↑</button><dialog aria-labelledby="search-title" id="site-search"><div class="dialog-head"><h2 id="search-title">Search the site</h2><button aria-label="Close search" class="icon-button" data-close-search="" type="button">×</button></div><label class="searchbox"><span aria-hidden="true">⌕</span><input aria-label="Search the entire website" autocomplete="off" id="global-query" placeholder="Search cases, papers, courses…" type="search"/></label><p class="muted mono" id="global-status" role="status">Type to search</p><div id="global-results"></div><div class="dialog-foot">Search runs locally in your browser. <kbd>Esc</kbd> to close.</div></dialog></body></html>
